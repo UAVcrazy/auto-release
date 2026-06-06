@@ -1,0 +1,21 @@
+{
+    "build": {
+        "script": "./build_pck",
+        "workdir": "."
+    },
+    "baidu": {
+        "enabled": false,
+        "remote_base": "Auto-release",
+        "upload_files": ["img", "ota_zip"]
+    },
+    "ota_server": {
+        "enabled": false,
+        "host": "ota.qstar.studio",
+        "port": 22,
+        "username": "jasper",
+        "password": "******",
+        "key_path": "",
+        "remote_base": "/home/jasper/update/Auto-release",
+        "upload_files": ["ota_zip"]
+    }
+}
